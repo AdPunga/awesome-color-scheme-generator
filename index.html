@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Scrimba Challenge - Color Scheme Generator</title>
+  </head>
+  <body>
+    <header>
+      <h1 class="header__title">Palette Generator</h1>
+      <div class="header__color-controls">
+        <input
+          type="color"
+          name="color-input"
+          id="header__seed-color"
+          value="#F55A5A"
+        />
+
+        <div class="header__palette-scheme-container">
+          <select name="scheme-picker" id="header__palette-scheme"></select>
+        </div>
+        <button id="header__scheme-btn">Get color scheme</button>
+      </div>
+    </header>
+    <main>
+      <span class="main__copied-message" id="clipboard-message"
+        >Copied to clipboard!</span
+      >
+      <div id="main__colors-container">
+        <div class="main__header-container">
+          <h2 class="main__header">Click the button to generate your scheme</h2>
+        </div>
+      </div>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
